@@ -1,0 +1,90 @@
+{
+ "updated": "2026-11-29",
+ "products": {
+  "Mister Low End": {
+   "version": "1.5.1",
+   "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/mister-low-end.html",
+   "formats": "Mac AU + VST3, Windows VST3"
+  },
+  "Bass Professor": {
+   "version": "2.5.0",
+   "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/bass-professor.html",
+   "formats": "Mac AU + VST3, Windows VST3"
+  },
+  "Ancient Synth": {
+   "version": "3.5.0",
+   "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/ancient-synth.html",
+   "formats": "Mac AU + VST3, Windows VST3"
+  },
+  "Ancient Voices": {
+   "version": "2.0.0",
+   "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/ancient-voices.html",
+   "formats": "Mac AU + VST3, Windows VST3"
+  },
+  "VocalScribe": {
+   "version": "4.1.0",
+   "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/vocalscribe.html",
+   "formats": "Mac AU + VST3, Windows VST3"
+  },
+  "Mister Smooth": {
+   "version": "1.6.0",
+   "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/mister-smooth.html",
+   "formats": "Mac AU + VST3, Windows VST3"
+  },
+  "Mister Leads": {
+   "version": "1.5.0",
+   "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/mister-leads.html",
+   "formats": "Mac AU + VST3, Windows VST3"
+  },
+  "Mister Arp": {
+   "version": "1.5.0",
+   "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/mister-arp.html",
+   "formats": "Mac AU + VST3, Windows VST3"
+  },
+  "VocalPunch": {
+   "version": "1.4.0",
+   "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/vocalpunch.html",
+   "formats": "Mac AU + VST3, Windows VST3"
+  },
+  "Midi Prophet": {
+   "version": "1.9.0",
+   "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/midi-prophet.html",
+   "formats": "Mac AU + VST3, Windows VST3"
+  },
+  "Stellar Pads": {
+   "version": "1.4.0",
+   "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/stellar-pads.html",
+   "formats": "Mac AU + VST3, Windows VST3"
+  },
+  "Mister Master": {
+   "version": "1.6.0",
+   "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/king-master.html",
+   "formats": "Mac AU + VST3, Windows VST3"
+  },
+  "Bass Enrich": {
+   "version": "1.3.0",
+   "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/bass-enrich.html",
+   "formats": "Mac AU + VST3, Windows VST3"
+  },
+  "Mister Variance": {
+   "version": "2.1.0",
+   "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/mister-variance.html",
+   "formats": "Mac AU + VST3, Windows VST3"
+  },
+  "Mister Variance MIDI": {
+   "version": "2.1.0",
+   "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/mister-variance.html",
+   "formats": "Mac AU + VST3, Windows VST3"
+  },
+  "Mister FX": {
+   "version": "1.1.0",
+   "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/mister-fx.html",
+   "formats": "Mac AU + VST3, Windows VST3"
+  },
+  "PluginClean": {
+   "version": "2.1.0",
+   "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/pluginclean.html",
+   "formats": "Mac and Windows app"
+  }
+ }
+}
