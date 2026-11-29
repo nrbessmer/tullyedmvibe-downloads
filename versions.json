@@ -82,8 +82,13 @@
    "formats": "Mac AU + VST3, Windows VST3"
   },
   "PluginClean": {
-   "version": "2.1.1",
+   "version": "2.1.2",
    "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/pluginclean.html",
+   "formats": "Mac and Windows app"
+  },
+  "Mister Practice": {
+   "version": "2.0.0",
+   "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/mister-practice.html",
    "formats": "Mac and Windows app"
   }
  }
