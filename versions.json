@@ -82,7 +82,7 @@
    "formats": "Mac AU + VST3, Windows VST3"
   },
   "PluginClean": {
-   "version": "2.1.2",
+   "version": "2.1.3",
    "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/pluginclean.html",
    "formats": "Mac and Windows app"
   },
