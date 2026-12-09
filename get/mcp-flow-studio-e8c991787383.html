@@ -48,9 +48,8 @@ footer{color:var(--muted);font-size:13px;text-align:center;margin-top:28px}
 </ol>
 <div id="wininst"><p style="margin:12px 0 6px"><b>Windows</b></p>
 <ol>
-<li>Run the downloaded <code>MCPFlowStudio-Windows-Setup.exe</code> and click through the installer.</li>
-<li>The VST3 goes into <code>C:\Program Files\Common Files\VST3</code>, where every DAW looks; a standalone app is in the Start menu.</li>
-<li>Rescan plug-ins in your DAW if it does not appear at once.</li>
+<li>Run the downloaded <code>MCPFlowStudio-Windows-Setup.exe</code> and click through the installer. If Windows says it does not know the publisher, choose <b>More info</b>, then <b>Run anyway</b>.</li>
+<li>Open MCP Flow Studio from the Start menu. <b>Help &rarr; Manual</b> opens the manual inside the app.</li>
 </ol></div>
 <p style="margin:12px 0 0"><b>Activate once:</b> the first time MCP Flow Studio opens, type the email address you bought with and click <b>Activate</b>. It needs the internet for that one check, then works offline. One purchase covers up to 3 of your computers, Mac or Windows.</p>
 <p><a href="../manuals/MCP-Flow-Studio-Manual.pdf">Read the MCP Flow Studio manual (PDF)</a> - also on this site at any time.</p>
@@ -62,7 +61,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;margin-top:28px}
 <footer>© 2026 Tully EDM Vibe · <a href="https://www.tullyedmvibe.com" rel="noreferrer">tullyedmvibe.com</a></footer>
 <script>
 (function(){
-  var MAC="../files/db7576ca79db9be1.bin", MACNAME="MCPFlowStudio-macOS.dmg", WIN="../files/.bin", WINNAME="MCPFlowStudio-Windows-Setup.exe", HASWIN=0;
+  var MAC="../files/db7576ca79db9be1.bin", MACNAME="MCPFlowStudio-macOS.dmg", WIN="../files/12d366d5730564f5.bin", WINNAME="MCPFlowStudio-Windows-Setup.exe", HASWIN=1;
   var err=document.getElementById('err');
   if(!HASWIN){document.getElementById('wincard').style.display='none'; document.getElementById('wininst').style.display='none';}
   var k=new URLSearchParams(location.search).get('k');
