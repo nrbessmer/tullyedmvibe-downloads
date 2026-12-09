@@ -19,14 +19,14 @@
   "Ancient Voices": {
    "version": "3.0.0",
    "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/ancient-voices.html",
-   "formats": "Mac AU + VST3",
-   "notes": "Now called MultiVox, with 50 new voices (Mac)."
+   "formats": "Mac AU + VST3, Windows VST3",
+   "notes": "Now called MultiVox, with 50 new voices."
   },
   "VocalScribe": {
    "version": "4.4.0",
    "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/vocalscribe.html",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "Clearer words and a Clarity knob (Mac; Windows is still 4.2.0)."
+   "notes": "Clearer words and a Clarity knob."
   },
   "Mister Smooth": {
    "version": "1.6.0",
@@ -96,7 +96,7 @@
   "MultiVox": {
    "version": "3.0.0",
    "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/ancient-voices.html",
-   "formats": "Mac AU + VST3",
+   "formats": "Mac AU + VST3, Windows VST3",
    "notes": "50 new voices."
   }
  }
