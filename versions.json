@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-11",
  "products": {
   "Mister Low End": {
    "version": "1.5.1",
@@ -59,7 +59,7 @@
    "formats": "Mac AU + VST3, Windows VST3"
   },
   "Mister Master": {
-   "version": "1.6.0",
+   "version": "1.7.0",
    "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/king-master.html",
    "formats": "Mac AU + VST3, Windows VST3"
   },
