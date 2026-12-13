@@ -23,10 +23,10 @@
    "notes": "Now called MultiVox, with 50 new voices."
   },
   "VocalScribe": {
-   "version": "4.7.0",
+   "version": "4.7.1",
    "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/vocalscribe.html",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "Clearer singer with new controls; on Mac it listens back and can draft your lyrics."
+   "notes": "Takes dial: 1 is fast, more takes keep the clearest (Mac). Clearer singer, new controls."
   },
   "Mister Smooth": {
    "version": "1.6.0",
