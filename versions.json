@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "products": {
   "Mister Low End": {
    "version": "1.5.1",
@@ -23,10 +23,10 @@
    "notes": "Now called MultiVox, with 50 new voices."
   },
   "VocalScribe": {
-   "version": "4.5.0",
+   "version": "4.7.0",
    "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/vocalscribe.html",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "Sing my recording: sing a recording of yourself in any voice."
+   "notes": "Clearer singer with new controls; on Mac it listens back and can draft your lyrics."
   },
   "Mister Smooth": {
    "version": "1.6.0",
