@@ -44,9 +44,10 @@
    "formats": "Mac AU + VST3, Windows VST3"
   },
   "VocalPunch": {
-   "version": "1.4.0",
+   "version": "1.5.0",
    "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/vocalpunch.html",
-   "formats": "Mac AU + VST3, Windows VST3"
+   "formats": "Mac AU + VST3, Windows VST3",
+   "notes": "OCTAVE: your voice one or two octaves down or up, with BLEND."
   },
   "Midi Prophet": {
    "version": "1.12.0",
