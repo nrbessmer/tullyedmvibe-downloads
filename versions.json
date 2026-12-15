@@ -4,17 +4,20 @@
   "Mister Low End": {
    "version": "1.5.1",
    "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/mister-low-end.html",
-   "formats": "Mac AU + VST3, Windows VST3"
+   "formats": "Mac AU + VST3, Windows VST3",
+   "notes": "A second die with six more effects, animated dice and a live view of what changes."
   },
   "Bass Professor": {
    "version": "2.5.0",
    "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/bass-professor.html",
-   "formats": "Mac AU + VST3, Windows VST3"
+   "formats": "Mac AU + VST3, Windows VST3",
+   "notes": "A second die with six more effects, animated dice and a live view of what changes."
   },
   "Ancient Synth": {
    "version": "3.5.1",
    "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/ancient-synth.html",
-   "formats": "Mac AU + VST3, Windows VST3"
+   "formats": "Mac AU + VST3, Windows VST3",
+   "notes": "A second die with six more effects, animated dice and a live view of what changes."
   },
   "Ancient Voices": {
    "version": "3.0.0",
@@ -31,17 +34,20 @@
   "Mister Smooth": {
    "version": "1.6.0",
    "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/mister-smooth.html",
-   "formats": "Mac AU + VST3, Windows VST3"
+   "formats": "Mac AU + VST3, Windows VST3",
+   "notes": "A second die with six more effects, animated dice and a live view of what changes."
   },
   "Mister Leads": {
    "version": "1.9.0",
    "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/mister-leads.html",
-   "formats": "Mac AU + VST3, Windows VST3"
+   "formats": "Mac AU + VST3, Windows VST3",
+   "notes": "A second die with six more effects, animated dice and a live view of what changes."
   },
   "Mister Arp": {
    "version": "1.9.0",
    "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/mister-arp.html",
-   "formats": "Mac AU + VST3, Windows VST3"
+   "formats": "Mac AU + VST3, Windows VST3",
+   "notes": "A second die with six more effects, animated dice and a live view of what changes."
   },
   "VocalPunch": {
    "version": "1.5.0",
@@ -52,37 +58,44 @@
   "Midi Prophet": {
    "version": "1.12.0",
    "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/midi-prophet.html",
-   "formats": "Mac AU + VST3, Windows VST3"
+   "formats": "Mac AU + VST3, Windows VST3",
+   "notes": "A second die with six more effects, animated dice and a live view of what changes."
   },
   "Stellar Pads": {
    "version": "1.8.0",
    "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/stellar-pads.html",
-   "formats": "Mac AU + VST3, Windows VST3"
+   "formats": "Mac AU + VST3, Windows VST3",
+   "notes": "A second die with six more effects, animated dice and a live view of what changes."
   },
   "Mister Master": {
    "version": "1.7.0",
    "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/king-master.html",
-   "formats": "Mac AU + VST3, Windows VST3"
+   "formats": "Mac AU + VST3, Windows VST3",
+   "notes": "A second die with six more effects, animated dice and a live view of what changes."
   },
   "Bass Enrich": {
    "version": "1.3.0",
    "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/bass-enrich.html",
-   "formats": "Mac AU + VST3, Windows VST3"
+   "formats": "Mac AU + VST3, Windows VST3",
+   "notes": "A second die with six more effects, animated dice and a live view of what changes."
   },
   "Mister Variance": {
    "version": "2.1.0",
    "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/mister-variance.html",
-   "formats": "Mac AU + VST3, Windows VST3"
+   "formats": "Mac AU + VST3, Windows VST3",
+   "notes": "A second die with six more effects, animated dice and a live view of what changes."
   },
   "Mister Variance MIDI": {
    "version": "2.1.0",
    "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/mister-variance.html",
-   "formats": "Mac AU + VST3, Windows VST3"
+   "formats": "Mac AU + VST3, Windows VST3",
+   "notes": "A second die with six more effects, animated dice and a live view of what changes."
   },
   "Mister FX": {
    "version": "1.1.0",
    "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/mister-fx.html",
-   "formats": "Mac AU + VST3, Windows VST3"
+   "formats": "Mac AU + VST3, Windows VST3",
+   "notes": "A second die with six more effects, animated dice and a live view of what changes."
   },
   "PluginClean": {
    "version": "2.1.4",
@@ -101,9 +114,10 @@
    "notes": "50 new voices."
   },
   "Mister Chance": {
-   "version": "1.0.0",
+   "version": "2.0.0",
    "page": "https://www.tullyedmvibe.com/mister-chance",
-   "formats": "Mac AU + VST3, Windows VST3"
+   "formats": "Mac AU + VST3, Windows VST3",
+   "notes": "A second die with six more effects, animated dice and a live view of what changes."
   }
  }
 }
