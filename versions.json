@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "products": {
   "Mister Low End": {
    "version": "1.5.1",
@@ -99,6 +99,11 @@
    "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/ancient-voices.html",
    "formats": "Mac AU + VST3, Windows VST3",
    "notes": "50 new voices."
+  },
+  "Mister Chance": {
+   "version": "1.0.0",
+   "page": "https://www.tullyedmvibe.com/mister-chance",
+   "formats": "Mac AU + VST3"
   }
  }
 }
