@@ -74,11 +74,11 @@ footer{color:var(--muted);font-size:13px;text-align:center;margin-top:28px}
   var err=document.getElementById('err');
   if(!HASWIN){document.getElementById('wincard').style.display='none'; document.getElementById('wininst').style.display='none';}
   var API="https://tully-licence.nrbessmer.workers.dev", PRODUCT="MultiVox";
-  var k=new URLSearchParams(location.search).get('k');   // an older link carries the key; the page now asks the service instead
+  var k=null;   // old links carried a key (?k=...) that no longer fits the files: ignore it and always ask the service
   var gate=document.getElementById('gate'), gerr=document.getElementById('gerr'), gbtn=document.getElementById('gbtn');
   var unlocked=function(){};
-  if(k){history.replaceState(null,'',location.pathname);}   // the key never stays in the address bar
-  else{
+  if(location.search){history.replaceState(null,'',location.pathname);}   // an old key never stays in the address bar
+  {
     gate.style.display='block';
     gbtn.addEventListener('click', async function(){
       gerr.hidden=true;
