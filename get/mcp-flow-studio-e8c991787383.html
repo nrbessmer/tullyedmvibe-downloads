@@ -27,7 +27,15 @@ footer{color:var(--muted);font-size:13px;text-align:center;margin-top:28px}
 <div class="brand">Tully EDM Vibe</div>
 <h1>Thanks! Here is <span>MCP Flow Studio</span></h1>
 <p class="tag">Desktop IDE for AI agents and MCP servers (Tully Technology). Your receipt has been emailed to you by Stripe.</p>
-<div class="card">
+<div class="card" id="gate" style="display:none">
+<h2>Unlock your MCP Flow Studio download</h2>
+<p style="margin:0 0 12px;color:var(--muted)">Type the email address and the name you bought MCP Flow Studio with, as on your receipt. They are checked against the payment records for MCP Flow Studio only.</p>
+<input id="gemail" type="email" autocomplete="email" placeholder="you@example.com" style="width:100%;padding:12px;border-radius:8px;border:1px solid #252836;background:#0e1015;color:var(--fg);font:inherit;margin-bottom:8px">
+<input id="gname" type="text" autocomplete="name" placeholder="Your name, as on the receipt" style="width:100%;padding:12px;border-radius:8px;border:1px solid #252836;background:#0e1015;color:var(--fg);font:inherit;margin-bottom:12px">
+<button class="btn" id="gbtn" style="font-size:16px;padding:14px 18px">UNLOCK DOWNLOAD</button>
+<p class="err" id="gerr" hidden></p>
+</div>
+<div class="card" id="dlcard">
 <button class="btn" id="dlmac"><svg viewBox="0 0 24 24" aria-hidden="true" style="width:22px;height:22px;vertical-align:-4px;margin-right:10px"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>DOWNLOAD FOR macOS</button>
 <div class="bar" id="barmac"><i id="fillmac"></i></div>
 <p class="small">app for macOS · macOS 15 or later · Apple Silicon</p>
@@ -36,7 +44,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;margin-top:28px}
 <div class="bar" id="barwin"><i id="fillwin"></i></div>
 <p class="small">app for Windows · Windows 10 or 11, 64-bit</p></div>
 <p class="err" id="err" hidden></p>
-<p class="small">Bookmark this page (with its full address) so you can download again later.</p>
+<p class="small">Bookmark this page: you can come back and download again at any time with your email and name.</p>
 </div>
 <div class="card">
 <h2>Install in one minute</h2>
@@ -51,7 +59,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;margin-top:28px}
 <li>Run the downloaded <code>MCPFlowStudio-Windows-Setup.exe</code> and click through the installer. If Windows says it does not know the publisher, choose <b>More info</b>, then <b>Run anyway</b>.</li>
 <li>Open MCP Flow Studio from the Start menu. <b>Help &rarr; Manual</b> opens the manual inside the app.</li>
 </ol></div>
-<p style="margin:12px 0 0"><b>Activate once:</b> the first time MCP Flow Studio opens, type the email address you bought with and click <b>Activate</b>. It needs the internet for that one check, then works offline. One purchase covers up to 3 of your computers, Mac or Windows.</p>
+<p style="margin:12px 0 0"><b>Activate once:</b> the first time MCP Flow Studio opens, type the email address and name you bought with, as on your receipt, and click <b>Activate</b>. It needs the internet for that one check, then works offline. One purchase covers up to 3 of your computers, Mac or Windows.</p>
 <p><a href="../manuals/MCP-Flow-Studio-Manual.pdf">Read the MCP Flow Studio manual (PDF)</a> - also on this site at any time.</p>
 </div>
 <div class="card">
@@ -64,12 +72,32 @@ footer{color:var(--muted);font-size:13px;text-align:center;margin-top:28px}
   var MAC="../files/db7576ca79db9be1.bin", MACNAME="MCPFlowStudio-macOS.dmg", WIN="../files/12d366d5730564f5.bin", WINNAME="MCPFlowStudio-Windows-Setup.exe", HASWIN=1;
   var err=document.getElementById('err');
   if(!HASWIN){document.getElementById('wincard').style.display='none'; document.getElementById('wininst').style.display='none';}
-  var k=new URLSearchParams(location.search).get('k');
+  var API="https://tully-licence.nrbessmer.workers.dev", PRODUCT="MCP Flow Studio";
+  var k=new URLSearchParams(location.search).get('k');   // an older link carries the key; the page now asks the service instead
+  var gate=document.getElementById('gate'), gerr=document.getElementById('gerr'), gbtn=document.getElementById('gbtn');
+  var unlocked=function(){};
+  if(k){history.replaceState(null,'',location.pathname);}   // the key never stays in the address bar
+  else{
+    gate.style.display='block';
+    gbtn.addEventListener('click', async function(){
+      gerr.hidden=true;
+      var email=document.getElementById('gemail').value.trim(), name=document.getElementById('gname').value.trim();
+      if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)||name.length<2){gerr.textContent='Please type the email address and the name on your receipt.'; gerr.hidden=false; return;}
+      gbtn.disabled=true; gbtn.textContent='CHECKING YOUR PURCHASE...';
+      try{
+        var r=await fetch(API+'/dl',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({product:PRODUCT,email:email,name:name})});
+        var j=await r.json();
+        if(j&&j.ok&&j.key){k=j.key; gate.style.display='none'; unlocked();}
+        else{gerr.textContent=(j&&j.error)||'The purchase could not be checked. Please try again, or write to info@tullyedmvibe.com.'; gerr.hidden=false;}
+      }catch(e){gerr.textContent='The purchase could not be checked (no connection?). Please try again, or write to info@tullyedmvibe.com.'; gerr.hidden=false;}
+      gbtn.disabled=false; gbtn.textContent='UNLOCK DOWNLOAD';
+    });
+  }
   function b64u(s){s=s.replace(/-/g,'+').replace(/_/g,'/'); while(s.length%4)s+='='; var b=atob(s),a=new Uint8Array(b.length); for(var i=0;i<b.length;i++)a[i]=b.charCodeAt(i); return a;}
   function wire(id, file, name, type, barId, fillId){
     var btn=document.getElementById(id), bar=document.getElementById(barId), fill=document.getElementById(fillId), label=btn.innerHTML;
     function fail(m){err.textContent=m; err.hidden=false; btn.disabled=false; btn.innerHTML=label;}
-    if(!k){btn.disabled=true; err.textContent='This download page needs the full link from your purchase. Check your email from Tully EDM Vibe / Stripe, or write to info@tullyedmvibe.com.'; err.hidden=false; return;}
+    if(!k){btn.disabled=true; var prev=unlocked; unlocked=function(){prev(); btn.disabled=false;};}
     btn.addEventListener('click', async function(){
       err.hidden=true; btn.disabled=true; btn.textContent='DOWNLOADING...'; bar.style.display='block';
       try{
@@ -84,7 +112,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;margin-top:28px}
         var a=document.createElement('a'); a.href=url; a.download=name; document.body.appendChild(a); a.click(); a.remove();
         setTimeout(function(){URL.revokeObjectURL(url);}, 60000);
         fill.style.width='100%'; btn.textContent='DOWNLOADED - CHECK YOUR DOWNLOADS FOLDER'; btn.disabled=false;
-      }catch(e){ fail('The download could not be unlocked ('+(e.message||e.name)+'). Please use the exact link from your purchase, or email info@tullyedmvibe.com.'); }
+      }catch(e){ fail('The download could not be unlocked ('+(e.message||e.name)+'). Please try again, or email info@tullyedmvibe.com.'); }
     });
   }
   wire('dlmac', MAC, MACNAME, 'application/x-apple-diskimage', 'barmac', 'fillmac');
