@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-16",
  "products": {
   "Mister Low End": {
    "version": "1.5.1",
@@ -7,9 +7,10 @@
    "formats": "Mac AU + VST3, Windows VST3"
   },
   "Bass Professor": {
-   "version": "2.5.0",
+   "version": "2.7.0",
    "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/bass-professor.html",
-   "formats": "Mac AU + VST3, Windows VST3"
+   "formats": "Mac AU + VST3, Windows VST3",
+   "notes": "New Pro Engine (sub, noise, wavefolder, pitch drop, second filter and LFO, modulation matrix, master EQ/compressor/pump/distortion), PRO MASTER, 541 presets."
   },
   "Ancient Synth": {
    "version": "3.5.1",
