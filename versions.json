@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "products": {
+  "Mister Ranger": {
+   "version": "1.0.0",
+   "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/mister-ranger.html",
+   "formats": "Mac AU + VST3, Windows VST3",
+   "notes": "New: expander that gives dynamic range back, 3 bands, KEEP TONE, WIDTH, band audition, 42 presets."
+  },
   "Mister Low End": {
    "version": "1.5.1",
    "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/mister-low-end.html",
