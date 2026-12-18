@@ -30,10 +30,10 @@
    "notes": "Now called MultiVox, with 50 new voices."
   },
   "VocalScribe": {
-   "version": "4.9.0",
+   "version": "4.10.0",
    "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/vocalscribe.html",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "Self-check: it listens back and re-sings unclear words (Mac). New Monitors band. 4.9: the genre presets now use the clearest voices, so more words come through."
+   "notes": "4.10: new Phrasing control - every line rises to its high note and eases off, lines build in fours, so vocals lead somewhere. Self-check: it listens back and re-sings unclear words (Mac). Monitors band. Genre presets use the clearest voices."
   },
   "Mister Smooth": {
    "version": "1.6.0",
