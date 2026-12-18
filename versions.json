@@ -8,23 +8,23 @@
    "notes": "New: expander that gives dynamic range back, 3 bands, KEEP TONE, WIDTH, band audition, 42 presets."
   },
   "Mister Low End": {
-   "version": "1.5.1",
+   "version": "1.5.2",
    "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/mister-low-end.html",
    "formats": "Mac AU + VST3, Windows VST3"
   },
   "Bass Professor": {
-   "version": "2.7.0",
+   "version": "2.7.1",
    "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/bass-professor.html",
    "formats": "Mac AU + VST3, Windows VST3",
    "notes": "New Pro Engine (sub, noise, wavefolder, pitch drop, second filter and LFO, modulation matrix, master EQ/compressor/pump/distortion), PRO MASTER, 541 presets."
   },
   "Ancient Synth": {
-   "version": "3.5.1",
+   "version": "3.5.2",
    "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/ancient-synth.html",
    "formats": "Mac AU + VST3, Windows VST3"
   },
   "Ancient Voices": {
-   "version": "3.0.0",
+   "version": "3.0.1",
    "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/ancient-voices.html",
    "formats": "Mac AU + VST3, Windows VST3",
    "notes": "Now called MultiVox, with 50 new voices."
@@ -52,13 +52,13 @@
    "notes": "New CHUNK styles (chord hits, bass + chords, power hits, octave bounce and more), 5 new arp modes, PUMP and VOWEL, PRO MASTER, a categorised preset chooser, 316 presets."
   },
   "VocalPunch": {
-   "version": "1.5.0",
+   "version": "1.5.1",
    "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/vocalpunch.html",
    "formats": "Mac AU + VST3, Windows VST3",
    "notes": "OCTAVE: your voice one or two octaves down or up, with BLEND."
   },
   "Midi Prophet": {
-   "version": "1.12.0",
+   "version": "1.12.1",
    "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/midi-prophet.html",
    "formats": "Mac AU + VST3, Windows VST3"
   },
@@ -88,7 +88,7 @@
    "formats": "Mac AU + VST3, Windows VST3"
   },
   "Mister FX": {
-   "version": "1.1.0",
+   "version": "1.1.1",
    "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/mister-fx.html",
    "formats": "Mac AU + VST3, Windows VST3"
   },
@@ -103,7 +103,7 @@
    "formats": "Mac and Windows app"
   },
   "MultiVox": {
-   "version": "3.0.0",
+   "version": "3.0.1",
    "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/ancient-voices.html",
    "formats": "Mac AU + VST3, Windows VST3",
    "notes": "50 new voices."
