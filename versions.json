@@ -46,10 +46,10 @@
    "formats": "Mac AU + VST3, Windows VST3"
   },
   "Mister Arp": {
-   "version": "2.0.0",
+   "version": "2.1.0",
    "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/mister-arp.html",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "New CHUNK styles (chord hits, bass + chords, power hits, octave bounce and more), 5 new arp modes, PUMP and VOWEL, PRO MASTER, a categorised preset chooser, 316 presets."
+   "notes": "6 new arp modes (Thirds, Spiral, Shuffle, Octaves, Pyramid, Trill), a VARY page (chord voicing, octave order, direction flip, EVOLVE) and 100 new presets: 416 in all."
   },
   "VocalPunch": {
    "version": "1.5.1",
