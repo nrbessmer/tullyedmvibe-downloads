@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-19",
  "products": {
   "Mister Ranger": {
    "version": "1.0.0",
@@ -58,9 +58,10 @@
    "notes": "OCTAVE: your voice one or two octaves down or up, with BLEND."
   },
   "Midi Prophet": {
-   "version": "1.12.1",
+   "version": "1.12.2",
    "page": "https://nrbessmer.github.io/tullyedmvibe-downloads/demo/midi-prophet.html",
-   "formats": "Mac AU + VST3, Windows VST3"
+   "formats": "Mac AU + VST3, Windows VST3 (Windows build follows)",
+   "notes": "New: TRUE GENRE (one-drops on beat three, Lydian chords, nine styles with their own groove, outros that play to the end), soft hats at Density 4-5, balanced starting mix, safer master. Listen: https://nrbessmer.github.io/tullyedmvibe-downloads/demo/midi-prophet-listen.html"
   },
   "Stellar Pads": {
    "version": "1.8.0",
