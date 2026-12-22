@@ -1,0 +1,127 @@
+{
+ "updated": "2026-12-21",
+ "products": {
+  "Mister Ranger": {
+   "version": "1.0.0",
+   "page": "https://tully-downloads.nrbessmer.workers.dev/demo/mister-ranger.html",
+   "formats": "Mac AU + VST3, Windows VST3",
+   "notes": "New: expander that gives dynamic range back, 3 bands, KEEP TONE, WIDTH, band audition, 42 presets."
+  },
+  "Mister Low End": {
+   "version": "1.5.2",
+   "page": "https://tully-downloads.nrbessmer.workers.dev/demo/mister-low-end.html",
+   "formats": "Mac AU + VST3, Windows VST3"
+  },
+  "Bass Professor": {
+   "version": "2.7.1",
+   "page": "https://tully-downloads.nrbessmer.workers.dev/demo/bass-professor.html",
+   "formats": "Mac AU + VST3, Windows VST3",
+   "notes": "New Pro Engine (sub, noise, wavefolder, pitch drop, second filter and LFO, modulation matrix, master EQ/compressor/pump/distortion), PRO MASTER, 541 presets."
+  },
+  "Ancient Synth": {
+   "version": "3.5.2",
+   "page": "https://tully-downloads.nrbessmer.workers.dev/demo/ancient-synth.html",
+   "formats": "Mac AU + VST3, Windows VST3"
+  },
+  "Ancient Voices": {
+   "version": "3.0.1",
+   "page": "https://tully-downloads.nrbessmer.workers.dev/demo/ancient-voices.html",
+   "formats": "Mac AU + VST3, Windows VST3",
+   "notes": "Now called MultiVox, with 50 new voices."
+  },
+  "VocalScribe": {
+   "version": "4.11.0",
+   "page": "https://tully-downloads.nrbessmer.workers.dev/demo/vocalscribe.html",
+   "formats": "Mac AU + VST3, Windows VST3",
+   "notes": "4.11.0: the sung vocal is saved with your project; Baritone, Giant and Monster can now be understood."
+  },
+  "Mister Smooth": {
+   "version": "1.7.0",
+   "page": "https://tully-downloads.nrbessmer.workers.dev/demo/mister-smooth.html",
+   "formats": "Mac AU + VST3, Windows VST3",
+   "notes": "162 presets in 14 groups (91 new), fairer AUTO GAIN on newly picked presets."
+  },
+  "Mister Leads": {
+   "version": "2.0.0",
+   "page": "https://tully-downloads.nrbessmer.workers.dev/demo/mister-leads.html",
+   "formats": "Mac AU + VST3, Windows VST3",
+   "notes": "225 presets in 18 style groups (108 new)."
+  },
+  "Mister Arp": {
+   "version": "2.1.0",
+   "page": "https://tully-downloads.nrbessmer.workers.dev/demo/mister-arp.html",
+   "formats": "Mac AU + VST3, Windows VST3",
+   "notes": "6 new arp modes (Thirds, Spiral, Shuffle, Octaves, Pyramid, Trill), a VARY page (chord voicing, octave order, direction flip, EVOLVE) and 100 new presets: 416 in all."
+  },
+  "VocalPunch": {
+   "version": "1.5.1",
+   "page": "https://tully-downloads.nrbessmer.workers.dev/demo/vocalpunch.html",
+   "formats": "Mac AU + VST3, Windows VST3",
+   "notes": "OCTAVE: your voice one or two octaves down or up, with BLEND."
+  },
+  "Midi Prophet": {
+   "version": "1.13.0",
+   "page": "https://tully-downloads.nrbessmer.workers.dev/demo/midi-prophet.html",
+   "formats": "Mac AU + VST3, Windows VST3",
+   "notes": "New: 31 styles in five new groups - Latin roads, World floor, Underground club, Bands & grooves, Moods & pixels - 201 in all. Older songs play as before. Listen: https://tully-downloads.nrbessmer.workers.dev/demo/midi-prophet-listen-113.html"
+  },
+  "Stellar Pads": {
+   "version": "1.8.0",
+   "page": "https://tully-downloads.nrbessmer.workers.dev/demo/stellar-pads.html",
+   "formats": "Mac AU + VST3, Windows VST3"
+  },
+  "Mister Master": {
+   "version": "1.8.0",
+   "page": "https://tully-downloads.nrbessmer.workers.dev/demo/king-master.html",
+   "formats": "Mac AU + VST3, Windows VST3",
+   "notes": "1.8: 56 new presets with a sound of their own (102 in all) in new groups; older presets and saved projects unchanged."
+  },
+  "Bass Enrich": {
+   "version": "1.3.0",
+   "page": "https://tully-downloads.nrbessmer.workers.dev/demo/bass-enrich.html",
+   "formats": "Mac AU + VST3, Windows VST3"
+  },
+  "Mister Variance": {
+   "version": "2.1.0",
+   "page": "https://tully-downloads.nrbessmer.workers.dev/demo/mister-variance.html",
+   "formats": "Mac AU + VST3, Windows VST3"
+  },
+  "Mister Variance MIDI": {
+   "version": "2.1.0",
+   "page": "https://tully-downloads.nrbessmer.workers.dev/demo/mister-variance.html",
+   "formats": "Mac AU + VST3, Windows VST3"
+  },
+  "Mister FX": {
+   "version": "1.1.1",
+   "page": "https://tully-downloads.nrbessmer.workers.dev/demo/mister-fx.html",
+   "formats": "Mac AU + VST3, Windows VST3"
+  },
+  "PluginClean": {
+   "version": "2.1.4",
+   "page": "https://tully-downloads.nrbessmer.workers.dev/demo/pluginclean.html",
+   "formats": "Mac and Windows app"
+  },
+  "Mister Practice": {
+   "version": "2.0.0",
+   "page": "https://tully-downloads.nrbessmer.workers.dev/demo/mister-practice.html",
+   "formats": "Mac and Windows app"
+  },
+  "MultiVox": {
+   "version": "3.0.1",
+   "page": "https://tully-downloads.nrbessmer.workers.dev/demo/ancient-voices.html",
+   "formats": "Mac AU + VST3, Windows VST3",
+   "notes": "50 new voices."
+  },
+  "Mister Chance": {
+   "version": "2.0.2",
+   "page": "https://www.tullyedmvibe.com/mister-chance",
+   "formats": "Mac AU + VST3, Windows VST3",
+   "notes": "New LEVEL MATCH keeps every roll about as loud as your sound, and rolls change more smoothly."
+  },
+  "MCP Flow Studio": {
+   "version": "1.5.1",
+   "page": "https://www.tullyedmvibe.com/tully-technology",
+   "formats": "Mac and Windows app"
+  }
+ }
+}
