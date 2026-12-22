@@ -54,10 +54,10 @@
    "notes": "6 new arp modes (Thirds, Spiral, Shuffle, Octaves, Pyramid, Trill), a VARY page (chord voicing, octave order, direction flip, EVOLVE) and 100 new presets: 416 in all."
   },
   "VocalPunch": {
-   "version": "1.5.1",
+   "version": "1.5.2",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/vocalpunch.html",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "OCTAVE: your voice one or two octaves down or up, with BLEND."
+   "notes": "1.5.2: sturdier - one bad sample no longer silences it, 2- and 4-bar echoes are no longer cut short, INPUT/OUTPUT/MIX glide when automated."
   },
   "Midi Prophet": {
    "version": "1.13.0",
