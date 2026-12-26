@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-26",
  "products": {
   "Mister Ranger": {
    "version": "1.0.0",
@@ -24,10 +24,10 @@
    "formats": "Mac AU + VST3, Windows VST3"
   },
   "Ancient Voices": {
-   "version": "3.0.1",
+   "version": "3.0.2",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/ancient-voices.html",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "Now called MultiVox, with 50 new voices."
+   "notes": "Now called MultiVox (3.0.2: sturdier), with 122 voices."
   },
   "VocalScribe": {
    "version": "4.11.0",
@@ -107,16 +107,16 @@
    "formats": "Mac and Windows app"
   },
   "MultiVox": {
-   "version": "3.0.1",
+   "version": "3.0.2",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/ancient-voices.html",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "50 new voices."
+   "notes": "Sturdier: a bad sample no longer silences it, steady noise voices."
   },
   "Mister Chance": {
-   "version": "2.0.2",
+   "version": "2.0.3",
    "page": "https://www.tullyedmvibe.com/mister-chance",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "New LEVEL MATCH keeps every roll about as loud as your sound, and rolls change more smoothly."
+   "notes": "Sturdier: a bad sample or odd host tempo no longer silences it."
   },
   "MCP Flow Studio": {
    "version": "1.5.1",
