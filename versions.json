@@ -2,10 +2,10 @@
  "updated": "2026-12-28",
  "products": {
   "Mister Ranger": {
-   "version": "1.0.0",
+   "version": "1.0.1",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/mister-ranger.html",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "New: expander that gives dynamic range back, 3 bands, KEEP TONE, WIDTH, band audition, 42 presets."
+   "notes": "Important fix: a broken value from automation or a damaged project could silence Mister Ranger, or leave it about 8 dB quieter, until you reloaded it; one broken sample from another plug-in could silence it in 3-band mode until playback was restarted. It now recovers by itself. Also fixed: on a mono track you can now open it as mono in, stereo out (Mono > Stereo), so it plays left and right. Your presets and projects sound the same."
   },
   "Mister Low End": {
    "version": "1.5.2",
@@ -61,10 +61,10 @@
    "notes": "1.5.2: sturdier - one bad sample no longer silences it, 2- and 4-bar echoes are no longer cut short, INPUT/OUTPUT/MIX glide when automated."
   },
   "Midi Prophet": {
-   "version": "1.13.0",
+   "version": "1.13.1",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/midi-prophet.html",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "New: 31 styles in five new groups - Latin roads, World floor, Underground club, Bands & grooves, Moods & pixels - 201 in all. Older songs play as before. Listen: https://tully-downloads.nrbessmer.workers.dev/demo/midi-prophet-listen-113.html"
+   "notes": "Scroll bar, taller tracks and zoom in the track list. A new copy now plays when you press play in your music program. Fixes for a sound drop when changing songs, a quiet instrument after stopping a pumping style, and count-in with LOOP on."
   },
   "Stellar Pads": {
    "version": "1.8.0",
@@ -72,10 +72,10 @@
    "formats": "Mac AU + VST3, Windows VST3"
   },
   "Mister Master": {
-   "version": "1.8.0",
+   "version": "1.8.1",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/king-master.html",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "1.8: 56 new presets with a sound of their own (102 in all) in new groups; older presets and saved projects unchanged."
+   "notes": "Important fix: Mister Master no longer pumps a song's volume up and down (in 1.8.0 and older the level could move by up to about 11 dB while a song played). The Balanced Master preset and new instances now use Low (-14 LUFS) loudness, so loading that preset in a Medium or High session makes it quieter: pick Medium or High again if you want it louder. With Deep Master off, very bright sounds no longer distort slightly (this uses more processor). The VST3 now also loads on a mono track with a stereo output. Your saved projects keep their settings."
   },
   "Bass Enrich": {
    "version": "1.3.1",
