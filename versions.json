@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-28",
  "products": {
   "Mister Ranger": {
    "version": "1.0.0",
@@ -19,9 +19,10 @@
    "notes": "New Pro Engine (sub, noise, wavefolder, pitch drop, second filter and LFO, modulation matrix, master EQ/compressor/pump/distortion), PRO MASTER, 541 presets."
   },
   "Ancient Synth": {
-   "version": "3.5.2",
+   "version": "3.5.3",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/ancient-synth.html",
-   "formats": "Mac AU + VST3, Windows VST3"
+   "formats": "Mac AU + VST3, Windows VST3",
+   "notes": "Important fixes. Notes now play as written: on Chromatic, G# to B used to play as G, and roots other than C could jump an octave, so saved projects that hit this will now sound different. EQ Lo no longer silences the sound; a saved EQ Lo cut gets much louder when you first move it, so check your volume. WT Morph, LFO and delay Sync, the FM Depth and Pan LFO destinations and Unison now work (on saved projects and factory presets, change the control once)."
   },
   "Ancient Voices": {
    "version": "3.0.2",
@@ -30,10 +31,10 @@
    "notes": "Now called MultiVox (3.0.2: sturdier), with 122 voices."
   },
   "VocalScribe": {
-   "version": "4.11.0",
+   "version": "4.11.1",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/vocalscribe.html",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "4.11.0: the sung vocal is saved with your project; Baritone, Giant and Monster can now be understood."
+   "notes": "4.11.1: smoother singing with fewer odd jumps between notes, fuller female and character voices, a new FINISH stage (smoothing, compression, delay, reverb) and a LOG window that shows each step of making the vocal."
   },
   "Mister Smooth": {
    "version": "1.7.0",
