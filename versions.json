@@ -13,10 +13,10 @@
    "formats": "Mac AU + VST3, Windows VST3"
   },
   "Bass Professor": {
-   "version": "2.7.1",
+   "version": "2.7.2",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/bass-professor.html",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "New Pro Engine (sub, noise, wavefolder, pitch drop, second filter and LFO, modulation matrix, master EQ/compressor/pump/distortion), PRO MASTER, 541 presets."
+   "notes": "Fixes: notes no longer stick when you change preset or Poly/Mono while playing, one bad value from your DAW can no longer silence it, it loads much faster, 1-bar and 2-bar delays and long tails are no longer cut short, and in 3-Band mode the Air band is heard and Unison Spread stays stereo (projects you saved before sound as they did)."
   },
   "Ancient Synth": {
    "version": "3.5.3",
@@ -78,9 +78,10 @@
    "notes": "1.8: 56 new presets with a sound of their own (102 in all) in new groups; older presets and saved projects unchanged."
   },
   "Bass Enrich": {
-   "version": "1.3.0",
+   "version": "1.3.1",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/bass-enrich.html",
-   "formats": "Mac AU + VST3, Windows VST3"
+   "formats": "Mac AU + VST3, Windows VST3",
+   "notes": "Fixes: MIX below 100% no longer thins out your bass (new projects; older projects sound as before), one bad value can no longer silence it, knobs no longer click, a mono track can open it in stereo, and the starting preset no longer pushes peaks into overload."
   },
   "Mister Variance": {
    "version": "2.1.0",
@@ -93,9 +94,10 @@
    "formats": "Mac AU + VST3, Windows VST3"
   },
   "Mister FX": {
-   "version": "1.1.1",
+   "version": "1.1.2",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/mister-fx.html",
-   "formats": "Mac AU + VST3, Windows VST3"
+   "formats": "Mac AU + VST3, Windows VST3",
+   "notes": "Important fix: a broken value from a damaged project or from automation could leave Mister FX silent until you reloaded it. It now keeps playing. IMPACT AT End now works on HOLD sounds: the boom lands when you let go of the key. All Sound Off (panic) now also stops the echo and reverb tails, and a broken host tempo shows as 120 BPM. Presets and saved projects sound the same, except that a project which automates Impact, Impact At or Shape into a held sound with IMPACT AT End now plays the boom."
   },
   "PluginClean": {
    "version": "2.1.4",
