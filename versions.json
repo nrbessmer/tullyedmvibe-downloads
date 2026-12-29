@@ -49,10 +49,10 @@
    "notes": "225 presets in 18 style groups (108 new)."
   },
   "Mister Arp": {
-   "version": "2.2.0",
+   "version": "2.2.1",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/mister-arp.html",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "Presets that peaked too high are turned down and rumble below hearing is filtered out (projects you saved before sound as they did). A bad tempo value can no longer freeze it, a damaged project no longer opens silent, and it plays during a count-in."
+   "notes": "Ratchet repeats, strum, humanise and stutter notes now play exactly on the beat, whatever buffer size your music program uses (before, they could land late). About half the presets use these, so some of your saved songs will sound a little tighter after updating."
   },
   "VocalPunch": {
    "version": "1.5.3",
