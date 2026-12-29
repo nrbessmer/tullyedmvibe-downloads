@@ -96,10 +96,10 @@
    "notes": "Crucial fix: a bad value from the DAW can no longer leave the audio effect silent. A mono track can also open it in stereo now (Logic: Mono > Stereo)."
   },
   "Mister FX": {
-   "version": "1.1.2",
+   "version": "1.1.3",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/mister-fx.html",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "Important fix: a broken value from a damaged project or from automation could leave Mister FX silent until you reloaded it. It now keeps playing. IMPACT AT End now works on HOLD sounds: the boom lands when you let go of the key. All Sound Off (panic) now also stops the echo and reverb tails, and a broken host tempo shows as 120 BPM. Presets and saved projects sound the same, except that a project which automates Impact, Impact At or Shape into a held sound with IMPACT AT End now plays the boom."
+   "notes": "Very high notes are much cleaner, preset and wave changes no longer click, and a short note on a long riser now reports its full length to your DAW. DRIVE eases in from zero, DECAY shows the real length of the boom, and the menus are labelled. Projects with very high notes, very low drive settings or automated changes can sound a little different."
   },
   "PluginClean": {
    "version": "2.1.4",
