@@ -13,10 +13,10 @@
    "formats": "Mac AU + VST3, Windows VST3"
   },
   "Bass Professor": {
-   "version": "2.7.2",
+   "version": "2.7.3",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/bass-professor.html",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "Fixes: notes no longer stick when you change preset or Poly/Mono while playing, one bad value from your DAW can no longer silence it, it loads much faster, 1-bar and 2-bar delays and long tails are no longer cut short, and in 3-Band mode the Air band is heard and Unison Spread stays stereo (projects you saved before sound as they did)."
+   "notes": "Fixes: the sustain pedal now works in Mono mode (new projects; older projects play as before), changing the echo time no longer clicks, and switching presets while a note plays is smoother."
   },
   "Ancient Synth": {
    "version": "3.5.3",
@@ -78,10 +78,10 @@
    "notes": "Important fix: Mister Master no longer pumps a song's volume up and down (in 1.8.0 and older the level could move by up to about 11 dB while a song played). The Balanced Master preset and new instances now use Low (-14 LUFS) loudness, so loading that preset in a Medium or High session makes it quieter: pick Medium or High again if you want it louder. With Deep Master off, very bright sounds no longer distort slightly (this uses more processor). The VST3 now also loads on a mono track with a stereo output. Your saved projects keep their settings."
   },
   "Bass Enrich": {
-   "version": "1.3.1",
+   "version": "1.3.2",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/bass-enrich.html",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "Fixes: MIX below 100% no longer thins out your bass (new projects; older projects sound as before), one bad value can no longer silence it, knobs no longer click, a mono track can open it in stereo, and the starting preset no longer pushes peaks into overload."
+   "notes": "Fixes: switching CHARACTER while audio plays is smoother, and choosing the preset already shown now reloads it. The preset arrows have tooltips."
   },
   "Mister Variance": {
    "version": "2.1.1",
