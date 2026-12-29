@@ -25,10 +25,10 @@
    "notes": "Important fixes. Notes now play as written: on Chromatic, G# to B used to play as G, and roots other than C could jump an octave, so saved projects that hit this will now sound different. EQ Lo no longer silences the sound; a saved EQ Lo cut gets much louder when you first move it, so check your volume. WT Morph, LFO and delay Sync, the FM Depth and Pan LFO destinations and Unison now work (on saved projects and factory presets, change the control once)."
   },
   "Ancient Voices": {
-   "version": "3.0.2",
+   "version": "3.0.3",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/ancient-voices.html",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "Now called MultiVox (3.0.2: sturdier), with 122 voices."
+   "notes": "Now called MultiVox. 3.0.3: LISTEN now works in the standalone app, and the Stutter, Harmony, Noise Reduction and Repeater switches now do something (a project saved with one of them on will now sound different)."
   },
   "VocalScribe": {
    "version": "4.11.1",
@@ -37,10 +37,10 @@
    "notes": "4.11.1: smoother singing with fewer odd jumps between notes, fuller female and character voices, a new FINISH stage (smoothing, compression, delay, reverb) and a LOG window that shows each step of making the vocal."
   },
   "Mister Smooth": {
-   "version": "1.7.0",
+   "version": "1.7.1",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/mister-smooth.html",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "162 presets in 14 groups (91 new), fairer AUTO GAIN on newly picked presets."
+   "notes": "A mono track can now open it in stereo, and MIX, DELTA and AUTO GAIN no longer click when you change them."
   },
   "Mister Leads": {
    "version": "2.0.0",
@@ -49,16 +49,16 @@
    "notes": "225 presets in 18 style groups (108 new)."
   },
   "Mister Arp": {
-   "version": "2.1.0",
+   "version": "2.2.0",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/mister-arp.html",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "6 new arp modes (Thirds, Spiral, Shuffle, Octaves, Pyramid, Trill), a VARY page (chord voicing, octave order, direction flip, EVOLVE) and 100 new presets: 416 in all."
+   "notes": "Presets that peaked too high are turned down and rumble below hearing is filtered out (projects you saved before sound as they did). A bad tempo value can no longer freeze it, a damaged project no longer opens silent, and it plays during a count-in."
   },
   "VocalPunch": {
-   "version": "1.5.2",
+   "version": "1.5.3",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/vocalpunch.html",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "1.5.2: sturdier - one bad sample no longer silences it, 2- and 4-bar echoes are no longer cut short, INPUT/OUTPUT/MIX glide when automated."
+   "notes": "Presets are no longer quieter than bypass when you load them, and Bypass and Octave no longer click. Projects you saved before keep their level."
   },
   "Midi Prophet": {
    "version": "1.13.1",
@@ -110,10 +110,10 @@
    "formats": "Mac and Windows app"
   },
   "MultiVox": {
-   "version": "3.0.2",
+   "version": "3.0.3",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/ancient-voices.html",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "Sturdier: a bad sample no longer silences it, steady noise voices."
+   "notes": "3.0.3: LISTEN now works in the standalone app, and the Stutter, Harmony, Noise Reduction and Repeater switches now do something (a project saved with one of them on will now sound different)."
   },
   "Mister Chance": {
    "version": "2.0.3",
