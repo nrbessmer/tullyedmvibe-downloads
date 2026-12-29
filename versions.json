@@ -31,10 +31,10 @@
    "notes": "Now called MultiVox. 3.0.3: LISTEN now works in the standalone app, and the Stutter, Harmony, Noise Reduction and Repeater switches now do something (a project saved with one of them on will now sound different)."
   },
   "VocalScribe": {
-   "version": "4.11.1",
+   "version": "4.12.0",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/vocalscribe.html",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "4.11.1: smoother singing with fewer odd jumps between notes, fuller female and character voices, a new FINISH stage (smoothing, compression, delay, reverb) and a LOG window that shows each step of making the vocal."
+   "notes": "4.12.0: 36 more voices (75 in all) and 36 more presets, steadier levels, clearer t, d, k, p and s word endings, a new Keep wide jumps switch, and it now opens on a mono track in stereo."
   },
   "Mister Smooth": {
    "version": "1.7.1",
