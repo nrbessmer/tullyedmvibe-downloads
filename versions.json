@@ -84,14 +84,16 @@
    "notes": "Fixes: MIX below 100% no longer thins out your bass (new projects; older projects sound as before), one bad value can no longer silence it, knobs no longer click, a mono track can open it in stereo, and the starting preset no longer pushes peaks into overload."
   },
   "Mister Variance": {
-   "version": "2.1.0",
+   "version": "2.1.1",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/mister-variance.html",
-   "formats": "Mac AU + VST3, Windows VST3"
+   "formats": "Mac AU + VST3, Windows VST3",
+   "notes": "Crucial fix: a bad value from the DAW can no longer leave the audio effect silent. A mono track can also open it in stereo now (Logic: Mono > Stereo)."
   },
   "Mister Variance MIDI": {
-   "version": "2.1.0",
+   "version": "2.1.1",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/mister-variance.html",
-   "formats": "Mac AU + VST3, Windows VST3"
+   "formats": "Mac AU + VST3, Windows VST3",
+   "notes": "Crucial fix: a bad value from the DAW can no longer leave the audio effect silent. A mono track can also open it in stereo now (Logic: Mono > Stereo)."
   },
   "Mister FX": {
    "version": "1.1.2",
