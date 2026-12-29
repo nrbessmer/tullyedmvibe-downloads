@@ -102,9 +102,10 @@
    "notes": "Very high notes are much cleaner, preset and wave changes no longer click, and a short note on a long riser now reports its full length to your DAW. DRIVE eases in from zero, DECAY shows the real length of the boom, and the menus are labelled. Projects with very high notes, very low drive settings or automated changes can sound a little different."
   },
   "PluginClean": {
-   "version": "2.1.4",
+   "version": "2.1.5",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/pluginclean.html",
-   "formats": "Mac and Windows app"
+   "formats": "Mac and Windows app",
+   "notes": "PluginClean now checks for updates at our new download address."
   },
   "Mister Practice": {
    "version": "2.0.0",
