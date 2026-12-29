@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "products": {
   "Mister Ranger": {
    "version": "1.0.1",
@@ -72,10 +72,10 @@
    "formats": "Mac AU + VST3, Windows VST3"
   },
   "Mister Master": {
-   "version": "1.8.1",
+   "version": "1.9.0",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/king-master.html",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "Important fix: Mister Master no longer pumps a song's volume up and down (in 1.8.0 and older the level could move by up to about 11 dB while a song played). The Balanced Master preset and new instances now use Low (-14 LUFS) loudness, so loading that preset in a Medium or High session makes it quieter: pick Medium or High again if you want it louder. With Deep Master off, very bright sounds no longer distort slightly (this uses more processor). The VST3 now also loads on a mono track with a stereo output. Your saved projects keep their settings."
+   "notes": "New in 1.9: PUNCH and TAIL, a transient shaper (plus lifts the hits and the room, minus softens them), and a preset chooser with 152 presets in five families, with search and favourites (50 new presets for presence and range and for transients). Very quiet mixes are now learned, a loud mix no longer plays too loud while it is first learned, and switching Deep Master while the song plays no longer clicks. Includes the 1.8.1 steady-volume fix. Saved projects keep their settings; the 102 older presets keep their numbers."
   },
   "Bass Enrich": {
    "version": "1.3.2",
