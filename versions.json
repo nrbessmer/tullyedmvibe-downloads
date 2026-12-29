@@ -13,10 +13,10 @@
    "formats": "Mac AU + VST3, Windows VST3"
   },
   "Bass Professor": {
-   "version": "2.7.3",
+   "version": "2.7.4",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/bass-professor.html",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "Fixes: the sustain pedal now works in Mono mode (new projects; older projects play as before), changing the echo time no longer clicks, and switching presets while a note plays is smoother."
+   "notes": "New: a Key Low modulation source for the mod matrix (opens Fold, Sub Level or Noise Level on low notes) and 22 new presets, 563 in all, including a new Pro Bands family. Earlier presets and saved projects sound as before."
   },
   "Ancient Synth": {
    "version": "3.5.3",
