@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "products": {
   "Mister Ranger": {
    "version": "1.0.1",
@@ -113,10 +113,10 @@
    "formats": "Mac and Windows app"
   },
   "MultiVox": {
-   "version": "3.0.3",
+   "version": "3.0.4",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/ancient-voices.html",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "3.0.3: LISTEN now works in the standalone app, and the Stutter, Harmony, Noise Reduction and Repeater switches now do something (a project saved with one of them on will now sound different)."
+   "notes": "3.0.4: Voices now sound the same at any buffer size (some were up to 8.5 dB quieter at small buffers). With Output above 100 percent a soft ceiling stops clipping (projects you saved are unchanged). The Ducking and Glitch controls now say what they do."
   },
   "Mister Chance": {
    "version": "2.0.3",
