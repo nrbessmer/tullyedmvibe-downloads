@@ -8,9 +8,10 @@
    "notes": "Important fix: a broken value from automation or a damaged project could silence Mister Ranger, or leave it about 8 dB quieter, until you reloaded it; one broken sample from another plug-in could silence it in 3-band mode until playback was restarted. It now recovers by itself. Also fixed: on a mono track you can now open it as mono in, stereo out (Mono > Stereo), so it plays left and right. Your presets and projects sound the same."
   },
   "Mister Low End": {
-   "version": "1.5.2",
+   "version": "1.5.3",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/mister-low-end.html",
-   "formats": "Mac AU + VST3, Windows VST3"
+   "formats": "Mac AU + VST3, Windows VST3",
+   "notes": "Important fix: a broken value from automation or a damaged project could silence Mister Low End until you reloaded it. Also fixed two stuck notes: a key held while you switched the Generator on kept droning, and so could a key held while your music app restarted its audio. Your presets and projects sound the same."
   },
   "Bass Professor": {
    "version": "2.7.4",
@@ -67,9 +68,10 @@
    "notes": "Scroll bar, taller tracks and zoom in the track list. A new copy now plays when you press play in your music program. Fixes for a sound drop when changing songs, a quiet instrument after stopping a pumping style, and count-in with LOOP on."
   },
   "Stellar Pads": {
-   "version": "1.8.0",
+   "version": "1.8.1",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/stellar-pads.html",
-   "formats": "Mac AU + VST3, Windows VST3"
+   "formats": "Mac AU + VST3, Windows VST3",
+   "notes": "Important fix: a broken value from automation or a damaged project could silence Stellar Pads until you reloaded it. Also fixed a hanging chord: keys held while you switched from Poly to Mono or Legato kept sounding after you let go. Your presets and projects sound the same."
   },
   "Mister Master": {
    "version": "1.9.0",
