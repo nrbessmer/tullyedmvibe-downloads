@@ -19,10 +19,10 @@
    "notes": "New: a Key Low modulation source for the mod matrix (opens Fold, Sub Level or Noise Level on low notes) and 22 new presets, 563 in all, including a new Pro Bands family. Earlier presets and saved projects sound as before."
   },
   "Ancient Synth": {
-   "version": "3.5.3",
+   "version": "3.5.4",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/ancient-synth.html",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "Important fixes. Notes now play as written: on Chromatic, G# to B used to play as G, and roots other than C could jump an octave, so saved projects that hit this will now sound different. EQ Lo no longer silences the sound; a saved EQ Lo cut gets much louder when you first move it, so check your volume. WT Morph, LFO and delay Sync, the FM Depth and Pan LFO destinations and Unison now work (on saved projects and factory presets, change the control once)."
+   "notes": "Fixes and better sound. Held notes no longer hang, notes after a pitch bend are in tune in new instances, the XY pad and a long-session crash are fixed. The string engines now play in tune and follow bend, glide and vibrato; a new HQ switch opens up the filter; the chorus is gentler (DEEP brings back the old one); Mono, Legato, Comb and arp velocity work properly. Factory presets now play at about the same level, and the five that distorted no longer do. Factory presets sound different from 3.5.3 where these reach them. Saved projects keep their sound until you change the control concerned."
   },
   "Ancient Voices": {
    "version": "3.0.3",
