@@ -56,10 +56,10 @@
    "notes": "Ratchet repeats, strum, humanise and stutter notes now play exactly on the beat, whatever buffer size your music program uses (before, they could land late). About half the presets use these, so some of your saved songs will sound a little tighter after updating."
   },
   "VocalPunch": {
-   "version": "1.5.4",
+   "version": "1.5.5",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/vocalpunch.html",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "A 4-bar echo is no longer cut short at slow tempos (projects you saved before sound as they did)."
+   "notes": "Bounces and exports keep long echoes: your music program is now told how long they run. The sound while playing is unchanged."
   },
   "Midi Prophet": {
    "version": "1.13.1",
