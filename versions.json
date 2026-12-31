@@ -2,10 +2,10 @@
  "updated": "2026-12-31",
  "products": {
   "Mister Ranger": {
-   "version": "1.0.1",
+   "version": "1.0.3",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/mister-ranger.html",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "Important fix: a broken value from automation or a damaged project could silence Mister Ranger, or leave it about 8 dB quieter, until you reloaded it; one broken sample from another plug-in could silence it in 3-band mode until playback was restarted. It now recovers by itself. Also fixed: on a mono track you can now open it as mono in, stereo out (Mono > Stereo), so it plays left and right. Your presets and projects sound the same."
+   "notes": "Fixes: peaks between the samples can no longer go above your CEILING or above the true peak of what you put in (many presets used to push them over 0 dBTP on a loud master). KEEP TONE now also holds the octave under the low crossover, which could lose up to 5 dB with a 3-band preset. The < button next to the preset list is visible again. In 1 BAND mode Mister Ranger uses less processing power than 1.0.1, and with RANGE at 0, 3 BANDS passes the sound through exactly. Delay reported to your DAW is now 5.8 ms."
   },
   "Mister Low End": {
    "version": "1.5.3",
