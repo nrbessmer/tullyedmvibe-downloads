@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "products": {
   "Mister Ranger": {
    "version": "1.0.1",
@@ -44,10 +44,10 @@
    "notes": "A mono track can now open it in stereo, and MIX, DELTA and AUTO GAIN no longer click when you change them."
   },
   "Mister Leads": {
-   "version": "2.0.0",
+   "version": "2.0.1",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/mister-leads.html",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "225 presets in 18 style groups (108 new)."
+   "notes": "Fixes one fault. A setting that is not a number (from a damaged project or a bad value sent by your music program) could silence the plug-in until it was reloaded; now it uses that setting's default. No preset or sound changes."
   },
   "Mister Arp": {
    "version": "2.2.1",
