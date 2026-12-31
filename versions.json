@@ -14,10 +14,10 @@
    "notes": "Important fix: a broken value from automation or a damaged project could silence Mister Low End until you reloaded it. Also fixed two stuck notes: a key held while you switched the Generator on kept droning, and so could a key held while your music app restarted its audio. Your presets and projects sound the same."
   },
   "Bass Professor": {
-   "version": "2.7.4",
+   "version": "2.7.5",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/bass-professor.html",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "New: a Key Low modulation source for the mod matrix (opens Fold, Sub Level or Noise Level on low notes) and 22 new presets, 563 in all, including a new Pro Bands family. Earlier presets and saved projects sound as before."
+   "notes": "75 very low presets now play an octave higher or a little louder, and Abyss Pad Bass is quieter. Riddim presets no longer click. In new projects, unison presets start at full level and the wavetable sounds cleaner. An upgrade now removes the old plug-in first. Saved projects keep their settings."
   },
   "Ancient Synth": {
    "version": "3.5.4",
@@ -35,14 +35,13 @@
    "version": "4.13.1",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/vocalscribe.html",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "4.13.1: 20 more voices (95 in all), a more expressive delivery with fuller dynamics and a breath at the end of each line, and Octave and Pitch settings that no longer leave the voice without words.",
-   "notify": false
+   "notes": "4.13.1: 20 more voices (95 in all), a more expressive delivery with fuller dynamics and a breath at the end of each line, and Octave and Pitch settings that no longer leave the voice without words."
   },
   "Mister Smooth": {
-   "version": "1.7.1",
+   "version": "1.7.2",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/mister-smooth.html",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "A mono track can now open it in stereo, and MIX, DELTA and AUTO GAIN no longer click when you change them."
+   "notes": "The small text is larger, a safety ceiling and a true-peak guard keep AUTO GAIN from pushing peaks over the top (-0.3 dBFS, and -0.6 dBTP between the samples), and a bad knob value from your music program no longer breaks the output. Nothing below the ceilings changes. 1.3 ms more reported latency."
   },
   "Mister Leads": {
    "version": "2.0.1",
@@ -51,10 +50,10 @@
    "notes": "Fixes one fault. A setting that is not a number (from a damaged project or a bad value sent by your music program) could silence the plug-in until it was reloaded; now it uses that setting's default. No preset or sound changes."
   },
   "Mister Arp": {
-   "version": "2.2.1",
+   "version": "2.2.2",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/mister-arp.html",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "Ratchet repeats, strum, humanise and stutter notes now play exactly on the beat, whatever buffer size your music program uses (before, they could land late). About half the presets use these, so some of your saved songs will sound a little tighter after updating."
+   "notes": "New: KEY Follow builds the scale on the chord you hold, FILL NOTES gives fuller loops from two or three notes, and REPEAT EACH LOOP makes random parts repeat. 65 presets are level-matched, the output stays under 0 dB, and a note on beat 1 of a bounce no longer jumps out. Songs you saved before keep their sound; many presets sound different when freshly loaded."
   },
   "VocalPunch": {
    "version": "1.5.5",
@@ -81,10 +80,10 @@
    "notes": "New in 1.9: PUNCH and TAIL, a transient shaper (plus lifts the hits and the room, minus softens them), and a preset chooser with 152 presets in five families, with search and favourites (50 new presets for presence and range and for transients). Very quiet mixes are now learned, a loud mix no longer plays too loud while it is first learned, and switching Deep Master while the song plays no longer clicks. Includes the 1.8.1 steady-volume fix. Saved projects keep their settings; the 102 older presets keep their numbers."
   },
   "Bass Enrich": {
-   "version": "1.3.2",
+   "version": "1.3.3",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/bass-enrich.html",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "Fixes: switching CHARACTER while audio plays is smoother, and choosing the preset already shown now reloads it. The preset arrows have tooltips."
+   "notes": "Presets are level-matched more closely and four of them now sound more distinct. A safety ceiling stops peaks going over, and switching CHARACTER no longer ticks. New projects get a more even response from PUNCH, SUB, HARMONICS and TIGHT. Saved projects sound as before unless their peaks were above -3 dBFS. Known limit: on very low notes SUB can sound at the note's own pitch."
   },
   "Mister Variance": {
    "version": "2.1.1",
@@ -99,10 +98,10 @@
    "notes": "Crucial fix: a bad value from the DAW can no longer leave the audio effect silent. A mono track can also open it in stereo now (Logic: Mono > Stereo)."
   },
   "Mister FX": {
-   "version": "1.1.3",
+   "version": "1.1.4",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/mister-fx.html",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "Very high notes are much cleaner, preset and wave changes no longer click, and a short note on a long riser now reports its full length to your DAW. DRIVE eases in from zero, DECAY shows the real length of the boom, and the menus are labelled. Projects with very high notes, very low drive settings or automated changes can sound a little different."
+   "notes": "Sounds with a tone no longer click where they start or stop, and several held keys no longer go over 0 dB. Ten wide presets hold up better in mono, and Sub Sweep and Rumble Bed can now be heard; saved projects keep their sound. The plug-in now reports 1.5 ms of latency, which your DAW compensates. Older projects can sound slightly different at the very start or end of a tone, or with many keys held."
   },
   "PluginClean": {
    "version": "2.1.5",
