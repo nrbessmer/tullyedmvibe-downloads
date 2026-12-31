@@ -110,10 +110,10 @@
    "notes": "PluginClean now checks for updates at our new download address."
   },
   "Mister Practice": {
-   "version": "2.1.0",
+   "version": "2.2.0",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/mister-practice.html",
    "formats": "Mac and Windows app",
-   "notes": "A clearer new look. Skip after a right answer no longer counts as a miss, and Show me lights every key."
+   "notes": "Save what you practised as sheet music and guitar tabs (PDF), reset your scores, a 44-key size, and a Show me menu for where the lit keys start."
   },
   "MultiVox": {
    "version": "3.0.4",
