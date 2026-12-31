@@ -110,9 +110,10 @@
    "notes": "PluginClean now checks for updates at our new download address."
   },
   "Mister Practice": {
-   "version": "2.0.0",
+   "version": "2.1.0",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/mister-practice.html",
-   "formats": "Mac and Windows app"
+   "formats": "Mac and Windows app",
+   "notes": "A clearer new look. Skip after a right answer no longer counts as a miss, and Show me lights every key."
   },
   "MultiVox": {
    "version": "3.0.4",
