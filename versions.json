@@ -121,10 +121,11 @@
    "notes": "3.0.4: Voices now sound the same at any buffer size (some were up to 8.5 dB quieter at small buffers). With Output above 100 percent a soft ceiling stops clipping (projects you saved are unchanged). The Ducking and Glitch controls now say what they do."
   },
   "Mister Chance": {
-   "version": "2.0.3",
+   "version": "2.0.4",
    "page": "https://www.tullyedmvibe.com/mister-chance",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "Sturdier: a bad sample or odd host tempo no longer silences it."
+   "notes": "Safer peaks: output stays under full scale, Level Match works on very quiet and very loud sound, and a roll sounds the same every time.",
+   "notify": false
   },
   "MCP Flow Studio": {
    "version": "1.5.1",
