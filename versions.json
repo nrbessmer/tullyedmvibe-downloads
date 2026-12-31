@@ -110,10 +110,10 @@
    "notes": "PluginClean now checks for updates at our new download address."
   },
   "Mister Practice": {
-   "version": "2.2.0",
+   "version": "2.2.1",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/mister-practice.html",
    "formats": "Mac and Windows app",
-   "notes": "Save what you practised as sheet music and guitar tabs (PDF), reset your scores, a 44-key size, and a Show me menu for where the lit keys start."
+   "notes": "Chords, inversions and progressions can now be answered by clicking the keys one at a time. Ear training no longer lights up the answer while it plays, and black keys are named to match the chord or scale."
   },
   "MultiVox": {
    "version": "3.0.4",
