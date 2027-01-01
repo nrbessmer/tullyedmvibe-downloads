@@ -129,9 +129,10 @@
    "notify": false
   },
   "MCP Flow Studio": {
-   "version": "1.5.1",
+   "version": "1.6.0",
    "page": "https://www.tullyedmvibe.com/tully-technology",
-   "formats": "Mac and Windows app"
+   "formats": "Mac and Windows app",
+   "notes": "Seven new steps (Run Flow, Merge, AI Router, AI Extract, Evaluator, MCP Resource, MCP Prompt), loops that run many items at once, better error handling, flow tests and version history, more capable agents and a much faster engine. Fixes: exporting a flow with Input, Utility or DBTF steps no longer produces a program that crashes, and exported and deployed code now stops when a tool's answer carries a warning, as the app does. Flows saved by 1.5 open as before. The Mac version needs macOS 15 or later on Apple Silicon."
   }
  }
 }
