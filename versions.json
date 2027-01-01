@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "products": {
   "Mister Ranger": {
    "version": "1.0.3",
@@ -26,7 +26,7 @@
    "notes": "Fixes and better sound. Held notes no longer hang, notes after a pitch bend are in tune in new instances, the XY pad and a long-session crash are fixed. The string engines now play in tune and follow bend, glide and vibrato; a new HQ switch opens up the filter; the chorus is gentler (DEEP brings back the old one); Mono, Legato, Comb and arp velocity work properly. Factory presets now play at about the same level, and the five that distorted no longer do. Factory presets sound different from 3.5.3 where these reach them. Saved projects keep their sound until you change the control concerned."
   },
   "Ancient Voices": {
-   "version": "3.0.3",
+   "version": "3.0.4",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/ancient-voices.html",
    "formats": "Mac AU + VST3, Windows VST3",
    "notes": "Now called MultiVox. 3.0.3: LISTEN now works in the standalone app, and the Stutter, Harmony, Noise Reduction and Repeater switches now do something (a project saved with one of them on will now sound different)."
@@ -68,10 +68,11 @@
    "notes": "Scroll bar, taller tracks and zoom in the track list. A new copy now plays when you press play in your music program. Fixes for a sound drop when changing songs, a quiet instrument after stopping a pumping style, and count-in with LOOP on."
   },
   "Stellar Pads": {
-   "version": "1.8.1",
+   "version": "1.8.2",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/stellar-pads.html",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "Important fix: a broken value from automation or a damaged project could silence Stellar Pads until you reloaded it. Also fixed a hanging chord: keys held while you switched from Poly to Mono or Legato kept sounding after you let go. Your presets and projects sound the same."
+   "notes": "Three quiet presets are now as loud as the others. Typed dial values are taken as written, bounces keep the whole echo and reverb tail, and old echoes no longer come back. Your saved projects play as before.",
+   "notify": false
   },
   "Mister Master": {
    "version": "1.9.0",
@@ -110,10 +111,11 @@
    "notes": "PluginClean now checks for updates at our new download address."
   },
   "Mister Practice": {
-   "version": "2.2.1",
+   "version": "2.2.2",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/mister-practice.html",
    "formats": "Mac and Windows app",
-   "notes": "Chords, inversions and progressions can now be answered by clicking the keys one at a time. Ear training no longer lights up the answer while it plays, and black keys are named to match the chord or scale."
+   "notes": "Notes such as E sharp and C flat are now written correctly, on screen and on your practice sheets. Saving a long practice sheet no longer freezes the window.",
+   "notify": false
   },
   "MultiVox": {
    "version": "3.0.4",
@@ -129,10 +131,11 @@
    "notify": false
   },
   "MCP Flow Studio": {
-   "version": "1.6.0",
+   "version": "1.6.1",
    "page": "https://www.tullyedmvibe.com/tully-technology",
    "formats": "Mac and Windows app",
-   "notes": "Seven new steps (Run Flow, Merge, AI Router, AI Extract, Evaluator, MCP Resource, MCP Prompt), loops that run many items at once, better error handling, flow tests and version history, more capable agents and a much faster engine. Fixes: exporting a flow with Input, Utility or DBTF steps no longer produces a program that crashes, and exported and deployed code now stops when a tool's answer carries a warning, as the app does. Flows saved by 1.5 open as before. The Mac version needs macOS 15 or later on Apple Silicon."
+   "notes": "Fixes a crash: the app could close without warning if you opened another flow while a run was working through a large amount of data. Large runs also use much less memory: the app was keeping every finished run. The Mac version needs macOS 15 or later on Apple Silicon.",
+   "notify": false
   }
  }
 }
