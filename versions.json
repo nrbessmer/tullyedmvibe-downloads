@@ -131,10 +131,10 @@
    "notify": false
   },
   "MCP Flow Studio": {
-   "version": "1.6.1",
+   "version": "1.7.0",
    "page": "https://www.tullyedmvibe.com/tully-technology",
    "formats": "Mac and Windows app",
-   "notes": "Fixes a crash: the app could close without warning if you opened another flow while a run was working through a large amount of data. Large runs also use much less memory: the app was keeping every finished run. The Mac version needs macOS 15 or later on Apple Silicon.",
+   "notes": "New: deploy and test a flow or agent as a Python or Rust package, comments on the diagram, and more example flows. Removed from the menus: 22 of the 44 DBTF-AI design tools, including the seven boundaries and the interface contract tools; saved flows that use them still run. Running a script or server with run-script now needs an activated licence. Result tables you have looked at no longer stay in memory.",
    "notify": false
   }
  }
