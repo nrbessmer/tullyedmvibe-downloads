@@ -62,10 +62,11 @@
    "notes": "Bounces and exports keep long echoes: your music program is now told how long they run. The sound while playing is unchanged."
   },
   "Midi Prophet": {
-   "version": "1.13.1",
+   "version": "1.13.2",
    "page": "https://tully-downloads.nrbessmer.workers.dev/demo/midi-prophet.html",
    "formats": "Mac AU + VST3, Windows VST3",
-   "notes": "Scroll bar, taller tracks and zoom in the track list. A new copy now plays when you press play in your music program. Fixes for a sound drop when changing songs, a quiet instrument after stopping a pumping style, and count-in with LOOP on."
+   "notes": "A song now holds one volume from start to finish. New songs: Jazz Swing and Blues Shuffle swing properly, Salsa runs at full speed, Heavy Metal keeps its ride, and three Afro & Latin pop styles are added. Saved projects keep their notes.",
+   "notify": false
   },
   "Stellar Pads": {
    "version": "1.8.2",
